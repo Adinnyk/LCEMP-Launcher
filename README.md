@@ -6,7 +6,7 @@
 ---
 
 ###  Overview
-Created out of a love for the project and a bit of boredom, this launcher simplifies the connection process by managing your credentials and server details in one place.
+A quick and easy way to launch LCEMP with user/ip/port saved without having to manually type it into a command prompt
 
 ---
 
