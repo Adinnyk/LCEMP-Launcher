@@ -1,16 +1,16 @@
 <div align="center">
-  <h1>🚀 LCEMP Launcher</h1>
+  <h1> LCEMP Launcher</h1>
   <p><i>A lightweight configuration utility built for the LCEMP project.</i></p>
 </div>
 
 ---
 
-### 📖 Overview
+###  Overview
 Created out of a love for the project and a bit of boredom, this launcher simplifies the connection process by managing your credentials and server details in one place.
 
 ---
 
-### 🛠️ Quick Start Guide
+###  Quick Start Guide
 
 <table width="100%">
   <tr>
@@ -37,15 +37,13 @@ Created out of a love for the project and a bit of boredom, this launcher simpli
 
 ---
 
-### ✨ Features
+###  Features
 
-* 💾 **Persistent Config:** Automatically generates and reads from `launcher.cfg`.
-* 📊 **Live Status:** Visual indicators show which settings are `[ENABLED]` or `[DISABLED]`.
-* 🧹 **Easy Reset:** Built-in option to wipe your configuration if you need a fresh start.
-* ⚡ **Direct Injection:** Passes arguments directly to the client executable for a seamless boot.
+*  **Persistent Config:** Automatically generates and reads from `launcher.cfg`.
+*  **Live Status:** Visual indicators show which settings are `[ENABLED]` or `[DISABLED]`.
+*  **Easy Reset:** Built-in option to wipe your config.
+   
 
 ---
 
-<div align="center">
-  <sub>Developed for the community. Enjoy the game!</sub>
-</div>
+
